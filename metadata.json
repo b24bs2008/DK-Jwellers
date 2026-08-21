@@ -1,0 +1,6 @@
+{
+  "name": "DK Jewellers",
+  "description": "Premium luxury jewellery showroom in Rajkot, Gujarat featuring live Google Search-grounded gold and silver market prices, AI consultant, collections, and custom jewellery services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
